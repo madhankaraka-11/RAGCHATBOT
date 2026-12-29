@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>RAG Chat board</title>
+<link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <aside class="slidebar">
+                <div class="logo">
+                    <h2>RAG AI</h2>
+                </div>
+            <div class="profile">
+            <div class="profile-icon">M</div>
+            <div class="profile-info">
+                <h4>WorkSpace</h4>
+                <p>Personal Account</p>
+            </div>
+        </div>
+
+        <div class="menu">
+            <p class="menu-heading">WorkSpace</p>
+            <a href="#" class="active">🏠︎Home</a>
+            <a href="#">🤝Team</a>
+            <p class="menu-heading">Projects</p>
+            <a href="#">Knowldege Base</a>
+            <a href="#">Documents</a>
+            <a href="#">Settings</a>
+            <p class="menu-heading">CHAT HISTORY</p>
+
+        <ul id="historyList">
+            <li>NO Conversations yet</li>
+        </ul>
+        </div>
+            </aside>
+        
+
+        <main class="main-content">
+            <header class="top-header">
+                <div>
+                    <h2>Knowldege Base</h2>
+                    <p>Manage and Orginize the documents</p>
+                </div>
+            <button id="newChatBtn">+ New Chat</button>
+            </header>
+
+        <section class="upload-section">
+            <h3>Upload Knowldege</h3>
+            <div class="Upload-Box">
+                <div class="upload-icon">⇧</div>
+                <h3>Upload documents </h3>
+                <p>Click to uploads or drag and drop</p>
+                <small>PDF and TXT files supported</small>
+                <input type="file" id="fileInput" accept=".pdf,.txt">
+                <button id="UploadBtn">Upload Document</button>
+            </div>
+        </section>
+
+        <section class="documents-section">
+            <h3>Your Documents</h3>
+            <div class="document-list" id="documentList">
+                <p>No document uploaded yet.</p>
+            </div>
+        </section>
+        </main>
+    <aside class="assistant-panel">
+        <header class="assistant-class">
+            <div class="ai-avtar">✦</div>
+            <div>
+                <h3>AI Assistant</h3>
+                <p>RAG Active</p>
+            </div>
+        </header>
+
+
+    <section class="messages" id="messages">
+        <div class="welcome">
+            <h2>welcome to the Rag Chat Bot</h2>
+            <p>I am Ready to answer to about your questions in your documents.</p>
+        </div>
+    </section>
+    <div class="chat-input">
+        <input type="text"
+        id="questionInput"
+        placeholder="Ask a question about your documents...">
+        <button id="sendBtn">➤</button>
+    </div>
+    </aside>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

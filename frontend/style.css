@@ -1,0 +1,296 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: sans-serif,Arial;
+    background-color: black;
+    color: whitesmoke;
+}
+.container{
+    display: flex;
+    min-height: 100vh;
+    gap: 15px;
+    padding: 15px;
+}
+.slidebar{
+    width: 240px;
+    background-color: black;
+    padding: 25px 15px;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+.logo h2{
+    color: white;
+    margin-bottom: 30px;
+}
+.profile{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background-color: black;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+.profile-icon{
+    width: 40px;
+    height: 40px;
+    background-color: blue;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+.profile-info h4{
+    margin-bottom: 5px;
+}
+.profile-info p{
+    font-size: 12px;
+    color: bisque;
+}
+.menu-heading{
+    color: cadetblue;
+    font-size: 12px;
+    margin: 20px 0 10px;
+}
+.menu a{
+    display: block;
+    text-decoration: none;
+    color: darkcyan;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 5px;
+}
+.menu a:hover,.menu a.active{
+    background-color: rgb(34, 6, 6);
+    color: azure;
+}
+#historyList{
+    list-style: none;
+    color: aliceblue;
+    font-size: 13px;
+    padding: 12px;
+}
+.main-content{
+    flex: 1;
+    min-width: 0;
+    padding: 20px;
+}
+.top-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+.top-header h2{
+    margin-bottom: 8px;
+}
+.top-header p{
+    color: aliceblue;
+    font-size: 14px;
+}
+#newChatBtn{
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.upload-section h3,.documents-section h3{
+    margin-bottom: 18px;
+}
+.Upload-Box{
+    background-color: black;
+    border: 2px solid gray;
+    border-radius: 12px;
+    padding: 35px 20px;
+    text-align: center;
+}
+.upload-icon{
+    font-size: 42px;
+    color: beige;
+    margin-bottom: 15px;
+}
+.Upload-Box h3{
+    margin-bottom: 10px;
+}
+.Upload-Box p{
+    color: blanchedalmond;
+    margin-bottom: 8px;
+}
+.Upload-Box small{
+    color: cornsilk;
+}
+#fileInput{
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+}
+#UploadBtn{
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#UploadBtn:hover,#newChatBtn:hover{
+    background-color: rgb(78, 78, 166);
+}
+.documents-section{
+    margin-top: 35px;
+}
+.assistant-panel{
+    width: 320px;
+    background-color: rgb(43, 4, 4);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+.assistant-class{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 20px;
+    border-bottom: 1px solid gray;
+}
+.ai-avtar{
+    width: 40px;
+    height: 40px;
+    background-color: black;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.assistant-class p{
+    color: azure;
+    font-size: 12px;
+    margin-top: 5px;
+}
+.messages{
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+.welcome{
+    text-align: center;
+    margin-top: 100px;
+}
+.welcome p{
+    color: beige;
+    font-style: 13px;
+    line-height: 1.6;
+}
+.welcome h2{
+font-size: 20px;
+margin-bottom: 12px;
+}
+
+.chat-input{
+    display: flex;
+    gap: 8px;
+    padding: 15px;
+    border: 1px solid burlywood;
+}
+.chat-input input{
+    flex: 1;
+    min-width: 0;
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+}
+.chat-input button{
+    background-color: dimgray;
+    color: white;
+    border: none;
+    padding: 0 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+@media(max-width:1050px){
+    .assistant-panel{
+        width: 280px;
+    }
+    .slidebar{
+        width: 200px;
+    }
+}
+@media(max-width:850px){
+    .container{
+        flex-direction: column;
+    }
+    .slidebar,.assistant-panel{
+        width: 100%;
+    }
+    .main-content{
+        padding: 10px;
+    }
+    .welcome{
+        margin-top: 40px;
+    }
+}
+
+#UploadBtn {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#UploadBtn:hover {
+    background-color: royalblue;
+    transform: translateY(-2px);
+}
+
+#newChatBtn {
+    transition: 0.3s;
+}
+
+.chat-input button {
+    min-width: 65px;
+    background-color: blue;
+    transition: 0.3s;
+}
+
+.chat-input button:hover {
+    background-color: royalblue;
+}
+
+.document-list {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+    color: #ccc;
+    min-height: 70px;
+}
+
+.documents-section h3 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.uploaded-document {
+    background-color: #292929;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    color: white;
+    border: 1px solid #444;
+    overflow-wrap: anywhere;
+}
