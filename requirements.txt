@@ -4,3 +4,4 @@ python-dotenv
 python-multipart
 sqlalchemy
 pg8000
+pypdf
